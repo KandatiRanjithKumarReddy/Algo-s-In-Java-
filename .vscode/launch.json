@@ -1,0 +1,133 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "recursion",
+            "request": "launch",
+            "mainClass": "recursion",
+            "projectName": "Algo.java_52046d0e"
+        },
+        {
+            "type": "java",
+            "name": "Solution",
+            "request": "launch",
+            "mainClass": "Solution",
+            "projectName": "Algo.java_52046d0e"
+        },
+        {
+            "type": "java",
+            "name": "mergesort",
+            "request": "launch",
+            "mainClass": "mergesort",
+            "projectName": "Algo.java_52046d0e"
+        },
+        {
+            "type": "java",
+            "name": "quicksort",
+            "request": "launch",
+            "mainClass": "quicksort",
+            "projectName": "Algo.java_52046d0e"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "basics",
+            "request": "launch",
+            "mainClass": "basics",
+            "projectName": "Algo.java_3b50e0bd"
+        },
+        {
+            "type": "java",
+            "name": "binarysearch",
+            "request": "launch",
+            "mainClass": "binarysearch",
+            "projectName": "Algo.java_3b50e0bd"
+        },
+        {
+            "type": "java",
+            "name": "bp",
+            "request": "launch",
+            "mainClass": "bp",
+            "projectName": "Algo.java_3b50e0bd"
+        },
+        {
+            "type": "java",
+            "name": "bubblesort",
+            "request": "launch",
+            "mainClass": "bubblesort",
+            "projectName": "Algo.java_3b50e0bd"
+        },
+        {
+            "type": "java",
+            "name": "insertionsort",
+            "request": "launch",
+            "mainClass": "insertionsort",
+            "projectName": "Algo.java_3b50e0bd"
+        },
+        {
+            "type": "java",
+            "name": "linearsearch",
+            "request": "launch",
+            "mainClass": "linearsearch",
+            "projectName": "Algo.java_3b50e0bd"
+        },
+        {
+            "type": "java",
+            "name": "linearsearch2",
+            "request": "launch",
+            "mainClass": "linearsearch2",
+            "projectName": "Algo.java_3b50e0bd"
+        },
+        {
+            "type": "java",
+            "name": "linearsearch3",
+            "request": "launch",
+            "mainClass": "linearsearch3",
+            "projectName": "Algo.java_3b50e0bd"
+        },
+        {
+            "type": "java",
+            "name": "mergesort",
+            "request": "launch",
+            "mainClass": "mergesort",
+            "projectName": "Algo.java_3b50e0bd"
+        },
+        {
+            "type": "java",
+            "name": "minmaxnumber",
+            "request": "launch",
+            "mainClass": "minmaxnumber",
+            "projectName": "Algo.java_3b50e0bd"
+        },
+        {
+            "type": "java",
+            "name": "quicksort",
+            "request": "launch",
+            "mainClass": "quicksort",
+            "projectName": "Algo.java_3b50e0bd"
+        },
+        {
+            "type": "java",
+            "name": "recursion",
+            "request": "launch",
+            "mainClass": "recursion",
+            "projectName": "Algo.java_3b50e0bd"
+        },
+        {
+            "type": "java",
+            "name": "selection",
+            "request": "launch",
+            "mainClass": "selection",
+            "projectName": "Algo.java_3b50e0bd"
+        }
+    ]
+}
